@@ -11,7 +11,7 @@ Check out the following resources:
   
 * Scanning Procedures
     - Explorer
-        - Non-multiband
+        - [Non-multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(Non-multiband))
         - [Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(Multiband))
     - Discovery
         - Non-multiband
