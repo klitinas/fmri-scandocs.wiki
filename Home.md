@@ -16,7 +16,7 @@ Check out the following resources:
         - [ABCD Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(ABCD-multiband))
     - Discovery
         - [Non-multiband](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(Non-multiband))
-        - Multiband
+        - [Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(Multiband))
 
 
 
