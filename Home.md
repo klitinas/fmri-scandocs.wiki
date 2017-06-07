@@ -6,8 +6,8 @@ Check out the following resources:
     - [Lab-specific commands/shortcuts](https://github.com/klitinas/fmri-scandocs/wiki/Lab-specific-Linux-Cheatsheat)
     
 * Scanner/Server configuration
-    - Explorer (Inside magnet)
-    - Discovery (Outside magnet)
+    - [Explorer (Inside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/inside_scanner_server_config.png)
+    - [Discovery (Outside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/outside_scanner_server_config.png)
   
 * Scanning Procedures
     - Explorer
