@@ -18,6 +18,7 @@ Note: for commands below you can use `man` to find out more info/other options, 
     * `ssh fmrilab@romero` to log into remote computer romero as user=fmrilab  
     *  `ssh fmrilab@141.213.95.83` same as above, but uses romero's IP address instead of the name.  
 * `ping <REMOTECOMPUTER>` tries to talk to a remote computer, a good first test to see if networking is behaving.
+* `hostname` tells you which computer you are currently on
 
 
 
