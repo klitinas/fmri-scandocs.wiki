@@ -1,4 +1,20 @@
-Here are some helpful Linux command line commands
+Below are some helpful Linux command line commands  
+## Directory Traversing
 * `pwd` Lists the current directory you are sitting in
-* `ls` Lists the files and directories of the current directories
+* `ls` Lists the files and directories of the a directory
 * `ls -lrt` An extension of `ls`, lists time stamp, other info of the files
+* `cd <DIR>` change to a different directory; e.g. `cd /export/subjects` puts you into /export/subjects 
+* `nautilus` opens a file manager window, similar to a Windows Explorer/Mac Finder interface 
+
+## File Management
+* `cat <FILE>` output the contents of a text file (NOTE: works best on shorter files)
+* `cp FILE1 FILE2` makes a copy of FILE1 into FILE2
+  
+## Networking
+* `ssh user@server` through the terminal window, logs you into a remote computer.  Examples:  
+    * `ssh fmrilab@romero` to log into remote computer romero as user=fmrilab  
+    *  `ssh fmrilab@141.213.95.83` same as above, but uses romero's IP address instead of the name.  
+* `ping <REMOTECOMPUTER>` tries to talk to a remote computer, a good first test to see if networking is behaving.
+
+
+
