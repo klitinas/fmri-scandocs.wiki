@@ -12,7 +12,7 @@ Check out the following resources:
 * Scanning Procedures
     - Explorer
         - Non-multiband
-        - Multiband
+        - [Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(Multiband))
     - Discovery
         - Non-multiband
         - Multiband
