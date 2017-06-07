@@ -1,4 +1,5 @@
-Below are some helpful Linux command line commands  
+Below are some helpful basic Linux command line commands.  
+Note: for commands below you can use `man` to find out more info/other options, e.g. `man pwd`   
 ## Directory Traversing
 * `pwd` Lists the current directory you are sitting in
 * `ls` Lists the files and directories of the a directory
@@ -9,6 +10,8 @@ Below are some helpful Linux command line commands
 ## File Management
 * `cat <FILE>` output the contents of a text file (NOTE: works best on shorter files)
 * `cp FILE1 FILE2` makes a copy of FILE1 into FILE2
+* `mkdir DIR` creates a new directory
+
   
 ## Networking
 * `ssh user@server` through the terminal window, logs you into a remote computer.  Examples:  
