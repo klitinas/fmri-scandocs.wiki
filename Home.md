@@ -3,7 +3,7 @@ Welcome to the fmri-scandocs wiki!
 Check out the following resources:  
 * Linux command line   
     - [Basics](https://github.com/klitinas/fmri-scandocs/wiki/Basic-Linux-Commands)
-    - Lab-specific shortcuts
+    - [Lab-specific commands/shortcuts](https://github.com/klitinas/fmri-scandocs/wiki/Lab-specific-Linux-Cheatsheat)
     
 * Scanner/Server configuration
     - Explorer (Inside magnet)
