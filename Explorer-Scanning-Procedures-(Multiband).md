@@ -1,6 +1,7 @@
 Most multiband studies on the inside scanner stream data to cameron.  
 ## Preparation
-1. In the back room connect the red ethernet cable to the correct network port of cameron [pic].  This will allow data to be transferred to the server as the scan is running.
+1. In the back room connect the red ethernet cable to the correct network port of cameron.  This will allow data to be transferred to the server as the scan is running.
+
 2. Open a terminal on the scanner and log into cameron as user=fmrilab by typing: 
     
     `ssh fmrilab@cameron`  
