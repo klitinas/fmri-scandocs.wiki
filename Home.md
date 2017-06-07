@@ -2,7 +2,7 @@ Welcome to the fmri-scandocs wiki!
   
 Check out the following resources:  
 * Linux command line   
-    - Basics
+    - [Basics](https://github.com/klitinas/fmri-scandocs/wiki/Basic-Linux-Commands)
     - Lab-specific shortcuts
     
 * Scanner/Server configuration
