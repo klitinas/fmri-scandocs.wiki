@@ -32,7 +32,7 @@ Most multiband studies on the inside scanner stream data to cameron.
 ## Post-Scanning
 1. After the exam is done, go to a terminal window.  To transfer over structural dicom files as well as any spectroscopy pfiles/dicoms collected, execute
   
-`pushexam_cameron [EXAMNUM]`  
+`pushexam [EXAMNUM]`  
   
   
 2. [not in place yet], eventually some file checker for the exam
