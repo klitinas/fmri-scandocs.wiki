@@ -18,7 +18,8 @@ Check out the following resources:
         - [Non-multiband](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(Non-multiband))
         - [Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(Multiband))
 
-
+* Misc
+    - [AutoVOI calculation](https://github.com/klitinas/fmri-scandocs/wiki/AutoVOI) (outside scanner/toro)
 
 
 
