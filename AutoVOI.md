@@ -1,4 +1,4 @@
-The main script to be run on the scanner is called **voi_calc.sh** and is located in /export/home1/krisanne_scripts/.  
+The main script to be run on the scanner is called **voi_calc.sh** and is located in `/export/home1/krisanne_scripts/`.  Eventually this should probably be called in a recon script.
 
 USAGE
 
