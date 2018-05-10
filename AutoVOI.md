@@ -1,4 +1,8 @@
-The main script to be run on the scanner is called **voi_calc.sh** and is located in `/export/home1/krisanne_scripts/`.  Eventually this should probably be called in a recon script.
+The main script to be run on the scanner is called **voi_calc.sh** and is located in `/export/home1/krisanne_scripts/`.  
+
+TO DO
+* Eventually this should probably be called in a recon script.
+* If there is an existing `coordinates.ini` file in `/usr/g/bin` on the scanner, need to archive it somehow (now it is just replaced each time.)
 
 USAGE
 
