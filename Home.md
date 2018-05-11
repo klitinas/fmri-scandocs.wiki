@@ -20,6 +20,6 @@ Check out the following resources:
 
 * Misc
     - [AutoVOI calculation](https://github.com/klitinas/fmri-scandocs/wiki/AutoVOI) (outside scanner/toro)
-
+    - [Scanner upgrade notes](https://github.com/klitinas/fmri-scandocs/wiki/Scanner-Upgrade-Notes)
 
 
