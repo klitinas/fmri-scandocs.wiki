@@ -1,6 +1,13 @@
-## Adjust permissions on scanner host
-* `chmod 700 ~/.ssh`
-* `chmod 755 ~/`
+## Configure scanner host
+* Permissions
+  * `chmod 700 ~/.ssh`
+  * `chmod 755 ~/`
+* Restore .cshrc file
+We set specific paths and aliases in the .cshrc file so we need to restore it from a backup:
+  * `cd ~`
+  * `mv .cshrc .cshrc.backup`
+  * `scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/.cshrc ./`
+
 
 ## SSH Keys
 1. `cd ~`
@@ -25,3 +32,4 @@
     * `cd /export/home1`
     * `scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/krisanne_scripts ./` 
 
+## Fix Known Hosts
