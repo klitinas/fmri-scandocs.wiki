@@ -17,3 +17,11 @@
     * On main server (romero), `su` to each of the above users and verify that logging into the scanner is passwordless
       * `ssh sdc@192.168.1.15`
 
+## Scanner Scripts
+1. Make log directory
+`mkdir /export/home1/krisanne_stuff/`
+2. Copy backed up scripts from the server into /export/home1.  The result should be a directory of scripts with path `/export/home1/krisanne_scripts/`.
+
+    * `cd /export/home1`
+    * `scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/krisanne_scripts ./` 
+
