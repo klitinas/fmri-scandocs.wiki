@@ -12,12 +12,20 @@
   * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/bin/recon4444 ./`
 
 ## Fix Known Hosts
-* On the server, `su` to each user account that is currently in use.  Users should be the following (romero):
-  * fmritransfer
-  * fmritech
-  * fmrilab
-  * rysm
-  * hammondcol
+* On the server, `su` to each user account that is currently in use.  Users should be the following:
+  * romero
+    * fmritransfer
+    * fmritech
+    * fmrilab
+    * rysm
+    * hammondcol
+  * cameron
+    * fmrilab
+  * toro
+    * fmritransfer
+    * fmrilab
+    * fmritech
+    * rysm
 * For each of the above users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address.
 
 ## SSH Keys
@@ -26,14 +34,14 @@
 `scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/.ssh ./`
 3. There should now be a `~/.ssh` directory with a bunch of keys (id_rsa*), a config file, etc. 
 4. Make sure the .ssh directory has 700 permissions.
-5. Test to make sure ssh keys work in both directions for all users.
+5. Test to make sure ssh keys work in both directions for all users on the servers.
     * On scanner
       * `ssh fmritransfer@192.168.1.5`
       * `ssh fmrilab@192.168.1.5`
       * `ssh rysm@192.168.1.5`
       * `ssh fmritech@192.168.1.5`
       * `ssh hammondcol@192.168.1.5`
-    * On main server (romero), `su` to each of the above users and verify that logging into the scanner is passwordless
+    * On servers, `su` to each of the in-use user accounts and verify that logging into the scanner is passwordless
       * `ssh sdc@192.168.1.15`
 
 ## Scanner Scripts
