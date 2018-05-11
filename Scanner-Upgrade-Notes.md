@@ -2,11 +2,14 @@
 * Permissions
   * `chmod 700 ~/.ssh`
   * `chmod 755 ~/`
-* Restore .cshrc file
-We set specific paths and aliases in the .cshrc file so we need to restore it from a backup:
+* Restore .cshrc file.  We set specific paths and aliases in the .cshrc file so we need to restore it from a backup:
   * `cd ~`
   * `mv .cshrc .cshrc.backup`
-  * `scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/.cshrc ./`
+  * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/.cshrc ./`
+* Recon scripts:  Recon scripts used for file transfer, etc. all are numbered in the 500s (e.g. recon501, recon507).  The one exception is recon4444 which is hardcoded for ABCD protocols.  Restore these from a backup into `usr/g/bin`
+  * `cd /usr/g/bin`
+  * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/bin/recon5* ./`
+  * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/bin/recon4444 ./`
 
 
 ## SSH Keys
