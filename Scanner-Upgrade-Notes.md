@@ -1,0 +1,19 @@
+## Adjust permissions on scanner host
+* `chmod 700 ~/.ssh`
+* `chmod 755 ~/`
+
+## SSH Keys
+1. `cd ~`
+2. There should be a backed up .ssh directory on the server (in this case, romero).  Copy it here:
+`scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/.ssh ./`
+3. There should now be a `~/.ssh` directory with a bunch of keys (id_rsa*), a config file, etc. 
+4. Make sure the .ssh directory has 700 permissions.
+5. Test to make sure ssh keys work in both directions for all users.
+    * On scanner
+      * `ssh fmritransfer@192.168.1.5`
+      * `ssh rysm@192.168.1.5`
+      * `ssh fmritech@192.168.1.5`
+      * `ssh hammondcol@192.168.1.5`
+    * On main server (romero), `su` to each of the above users and verify that logging into the scanner is passwordless
+      * `ssh sdc@192.168.1.15`
+
