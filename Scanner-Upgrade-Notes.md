@@ -1,3 +1,4 @@
+## Backup locations (both servers)
 ## Configure scanner host
 * Permissions
   * `chmod 700 ~/.ssh`
