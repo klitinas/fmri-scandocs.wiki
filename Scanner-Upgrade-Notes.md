@@ -11,6 +11,14 @@
   * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/bin/recon5* ./`
   * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/bin/recon4444 ./`
 
+## Fix Known Hosts
+* On the server, `su` to each user account that is currently in use.  Users should be the following (romero):
+  * fmritransfer
+  * fmritech
+  * fmrilab
+  * rysm
+  * hammondcol
+* For each of the above users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address.
 
 ## SSH Keys
 1. `cd ~`
@@ -21,6 +29,7 @@
 5. Test to make sure ssh keys work in both directions for all users.
     * On scanner
       * `ssh fmritransfer@192.168.1.5`
+      * `ssh fmrilab@192.168.1.5`
       * `ssh rysm@192.168.1.5`
       * `ssh fmritech@192.168.1.5`
       * `ssh hammondcol@192.168.1.5`
@@ -34,5 +43,3 @@
 
     * `cd /export/home1`
     * `scp -rp fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/krisanne_scripts ./` 
-
-## Fix Known Hosts
