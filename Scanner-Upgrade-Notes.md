@@ -1,4 +1,7 @@
-## Backup locations (both servers)
+## Backup locations 
+We should make a backup of important files so that we can restore them after the upgrade is complete.  Here are the current locations:
+* Inside scanner: `romero` along `/export/home/fmrilab/krisanne_test/20180508_scanner_backup`
+* Outside scanner: `toro` along `/export/krisanne/20180512_scanner_backup`
 ## Configure scanner host
 * Permissions
   * `chmod 700 ~/.ssh`
