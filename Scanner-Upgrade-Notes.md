@@ -31,7 +31,7 @@ We should make a backup of important files so that we can restore them after the
     * fmritech
     * rysm
 * For each of the above users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address:
-  * Inside:  `192.168.1.5`
+  * Inside:  `192.168.1.15`
   * Outside: `10.0.1.1`
 
 ## SSH Keys
@@ -47,6 +47,7 @@ We should make a backup of important files so that we can restore them after the
       * `ssh rysm@192.168.1.5`
       * `ssh fmritech@192.168.1.5`
       * `ssh hammondcol@192.168.1.5`
+      * `ssh fmrilab@10.0.1.40` (cameron)
     * On servers, `su` to each of the in-use user accounts and verify that logging into the scanner is passwordless
       * `ssh sdc@192.168.1.15`
 
