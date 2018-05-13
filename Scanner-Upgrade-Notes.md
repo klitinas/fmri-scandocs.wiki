@@ -1,5 +1,5 @@
 ## Backup locations 
-We should make a backup of important files so that we can restore them after the upgrade is complete.  Here are the current locations:
+We should make a backup of important files so that we can restore them after the upgrade is complete.  Here are the current locations to use.  Examples in the seconds below show commands for inside scanner, but the syntax is the same for outside.
 * Inside scanner: `romero` along `/export/home/fmrilab/krisanne_test/20180508_scanner_backup`
 * Outside scanner: `toro` along `/export/krisanne/20180512_scanner_backup`
 ## Configure scanner host
@@ -30,7 +30,9 @@ We should make a backup of important files so that we can restore them after the
     * fmrilab
     * fmritech
     * rysm
-* For each of the above users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address.
+* For each of the above users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address:
+  * Inside:  `192.168.1.5`
+  * Outside: `10.0.1.1`
 
 ## SSH Keys
 1. `cd ~`
