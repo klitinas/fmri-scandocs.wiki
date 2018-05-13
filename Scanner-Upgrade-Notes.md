@@ -2,6 +2,32 @@
 We should make a backup of important files so that we can restore them after the upgrade is complete.  Here are the current locations to use.  Examples in the seconds below show commands for inside scanner, but the syntax is the same for outside.
 * Inside scanner: `romero` along `/export/home/fmrilab/krisanne_test/20180508_scanner_backup`
 * Outside scanner: `toro` along `/export/krisanne/20180512_scanner_backup`
+## Server accounts
+Below are the accounts that are currently in use for day to day transfer and processing.  SSH keys and scripts need to be configured to work for all.
+  * romero
+    * fmritransfer
+    * fmritech
+    * fmrilab
+    * rysm
+    * hammondcol
+  * cameron
+    * fmrilab
+  * toro
+    * fmritransfer
+    * fmrilab
+    * fmritech
+    * rysm
+
+## IP addresses
+Below are the IP addresses for the scanners and servers
+* Scanners
+  * Inside:  `192.168.1.15`
+  * Outside: `10.0.1.1`
+* Servers
+  * romero:  `192.168.1.5`
+  * cameron: `10.0.1.40` and `141.213.95.110`
+  * toro: `10.0.1.40`
+
 ## Configure scanner host
 * Permissions
   * `chmod 700 ~/.ssh`
@@ -16,21 +42,8 @@ We should make a backup of important files so that we can restore them after the
   * `scp -p fmrilab@192.168.1.5:/export/home/fmrilab/krisanne_test/20180508_scanner_backup/bin/recon4444 ./`
 
 ## Fix Known Hosts
-* On the server, `su` to each user account that is currently in use.  Users should be the following:
-  * romero
-    * fmritransfer
-    * fmritech
-    * fmrilab
-    * rysm
-    * hammondcol
-  * cameron
-    * fmrilab
-  * toro
-    * fmritransfer
-    * fmrilab
-    * fmritech
-    * rysm
-* For each of the above users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address:
+* On the server, `su` to each user account that is currently in use (see Server Accounts above)
+* For each of the users, edit the file `~/.ssh/known_hosts`.  Remove the line with the scanner IP address:
   * Inside:  `192.168.1.15`
   * Outside: `10.0.1.1`
 
