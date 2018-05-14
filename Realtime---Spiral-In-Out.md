@@ -37,3 +37,4 @@
       * `cd /export/subjects/realtime/transform`
       * `./archive_transform.sh [SUBJECTNAME]`
  
+14.  [SHELL] Copy pfiles from scanner onto the server, as well as structural dicoms.
