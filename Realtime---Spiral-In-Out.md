@@ -16,3 +16,24 @@
     * `cd /export/subjects/realtime/transform`
     * `./getresampledroi.sh [EXAMNUM] [OVERLAYSERIESNUM]`
 
+7.  [MATLAB] set the environment
+    * `load rtvars`  [check that iSlices is defined]
+    * `setrt_env` [check that roipltflg=1, refpltflg=0]
+    * `prep_udpA` [after prep_udp is run on the paradigm machine]
+
+9.  [SHELL] Once all is ready to collect the task runs (either feedback or no feedback), start the streaming.
+    * `cd /export/subjects/realtime`
+    * `rds_launcher -o stream` [run after scan is prepped]
+
+10.  [MATLAB] Start the monitor to wait for incoming data
+      * `in_out_rt_par_monitor`
+
+11.  [SHELL] Once the run is complete, move the data to a subdirectory and give it a meaningful name
+      * `./archive_run.sh run_01` 
+
+12.  Repeat steps 9 and 10 for all runs.
+
+13.  [SHELL] Save the ROI information for this subject
+      * `cd /export/subjects/realtime/transform`
+      * `./archive_transform.sh [SUBJECTNAME]`
+ 
