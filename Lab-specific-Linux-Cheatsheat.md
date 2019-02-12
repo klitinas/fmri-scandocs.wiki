@@ -16,6 +16,9 @@ Commands that are run on the scanner, not remotely.
 
 ### Inside scanner
 * `pushexam <EXAMNUM>` used for multiband studies done inside, pushes structural data to cameron at the end of the exam
+
+### Outside scanner
+* `dcm2fiona <EXAMNUM>` transfers dicom data to the fiona box (ABCD studies only)
  
   
   
