@@ -23,18 +23,17 @@ Commands that are run on the scanner, not remotely.
 Commands run on the remote servers (need to ssh into them first)
 ### General
 * `cds` shortcut, changes directory to `/export/subjects/scratch/` where data is autotransferred.
+* `scan_stab` starts the 32 channel stability (cameron or toro)
 ### Inside scanner
 #### Romero
 * `fetchexam <EXAMNUM>` run on romero for non-multiband studies, fetches structural data to romero at the end of the exam
 * `um-flex` run on romero at the end of the study after fetching the structural data over, starts the processing of non-multiband studies.  
-#### Cameron
-* `scan` starts the program that transfers multiband data to the server.   
+   
 
 ### Outside scanner
 The server to use for all outside scanning is **toro**.
 * `neton` before the scan starts, enables the needed network connection.  Will require the user password
 * `netoff` execute after the scan has ended. Disables the network connection enabled via neton.  Will require the user password
-* `scan` starts the program that transfers multiband data to the server. If neton has not been called previously, this will prompt for a password to enable the network before starting to stream data.
 * `fetchexam <EXAMNUM>` run on toro for all studies, fetches structural data to toro at the end of the exam
 
 
