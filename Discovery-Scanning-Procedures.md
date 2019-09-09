@@ -20,12 +20,14 @@ which is a shortcut to the 'cleanscanner' command.  NOTE:  execute this on the s
 2. Log into toro by typing `ssh username@toro`.  Full time techs:  username is your uniqname.  Others: username is `fmritech`.
 3. Transfer over structural dicom files as well as any spectroscopy pfiles/dicoms collected, execute  
 `fetchexam EXAMNUM`  
-4. On toro, change into the subject directory just scanned:  
+4. On scanner, transfer multiband raw data to toro: `mbpush [EXAMNUM]` or `multibandpush [EXAMNUM]`
+
+5. On toro, change into the subject directory just scanned:  
     `cds`  
     `cd [SUBJECT]`  
   
-5. [NOTE: almost obsolete] Run the processing stream by typing  
+6. [NOTE: almost obsolete] Run the processing stream by typing  
       `um-flex-generic`  
-6.  If it shows warnings about unexpected/missing files, make sure it reflects what was collected and type 'y' or 'n' accordingly.
-7.  Still on toro, execute the `netoff` command to disable the network connection that was activated via `neton`.
+7.  If it shows warnings about unexpected/missing files, make sure it reflects what was collected and type 'y' or 'n' accordingly.
+8.  Still on toro, execute the `netoff` command to disable the network connection that was activated via `neton`.
   
