@@ -5,7 +5,7 @@
     - [Lab-specific commands/shortcuts](https://github.com/klitinas/fmri-scandocs/wiki/Lab-specific-Linux-Cheatsheat)
     
 * Scanner/Server configuration
-    - [Explorer (Inside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/inside_scanner_server_config.png)
+    - [Explorer (Inside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/inside_scanner_server_config_2019.png)
     - [Discovery (Outside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/outside_scanner_server_config.png)
   
 * Scanning Procedures
