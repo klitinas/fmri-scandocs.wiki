@@ -14,7 +14,7 @@
         - [Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(Multiband))
         - [ABCD Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(ABCD-multiband))
     - Discovery
-        - [Non-ABCD](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(Non-ABCD))
+        - [Regular](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(Non-ABCD))
         - [ABCD](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(ABCD))
 
 
