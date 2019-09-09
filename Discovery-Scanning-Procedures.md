@@ -1,9 +1,9 @@
-Conventional spiral/EPI non-multiband studies do not need to be streamed as the study is progressing.  Data will be transferred to toro.    
+Data from the outside scanner will be transferred to toro.    
 ## Preparation
 1.  Clear off disk space on the scanner.  Open a terminal to remove old files:  
 `cs`  
 which is a shortcut to the 'cleanscanner' command.  NOTE:  execute this on the scanner, not the server.
-2.  Log into toro by typing `ssh username@toro`.  Full time techs:  username is your uniqname.  Others: username is `fmritech`.
+2.  Log into toro by typing `ssh username@toro`.  For techs: username is `fmritech`.
 3.  Execute the command `neton` and enter your password as prompted.  This will enable the network needed to transfer files to the server.
 
 ## Scanning
@@ -20,11 +20,11 @@ which is a shortcut to the 'cleanscanner' command.  NOTE:  execute this on the s
 2. Log into toro by typing `ssh username@toro`.  Full time techs:  username is your uniqname.  Others: username is `fmritech`.
 3. Transfer over structural dicom files as well as any spectroscopy pfiles/dicoms collected, execute  
 `fetchexam EXAMNUM`  
-4. On romero, change into the subject directory just scanned:  
+4. On toro, change into the subject directory just scanned:  
     `cds`  
     `cd [SUBJECT]`  
   
-5. Run the processing stream by typing  
+5. [NOTE: almost obsolete] Run the processing stream by typing  
       `um-flex-generic`  
 6.  If it shows warnings about unexpected/missing files, make sure it reflects what was collected and type 'y' or 'n' accordingly.
 7.  Still on toro, execute the `netoff` command to disable the network connection that was activated via `neton`.
