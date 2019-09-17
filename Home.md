@@ -9,13 +9,8 @@
     - [Discovery (Outside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/outside_scanner_server_config.png)
   
 * Scanning Procedures
-    - Explorer
-        - [Non-multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(Non-multiband))
-        - [Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(Multiband))
-        - [ABCD Multiband](https://github.com/klitinas/fmri-scandocs/wiki/Explorer-Scanning-Procedures-(ABCD-multiband))
-    - Discovery
-        - [Regular](https://github.com/klitinas/fmri-scandocs/wiki/Scanning-Procedures)
-        - [ABCD](https://github.com/klitinas/fmri-scandocs/wiki/Discovery-Scanning-Procedures-(ABCD))
+    * [Regular (non-ABCD)](https://github.com/klitinas/fmri-scandocs/wiki/Scanning-Procedures)
+    * [ABCD](https://github.com/klitinas/fmri-scandocs/wiki/Scanning-Procedures-(ABCD))
 
 
 * Misc
