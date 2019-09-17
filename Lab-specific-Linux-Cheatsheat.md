@@ -26,16 +26,17 @@ Commands run on the remote servers (need to ssh into them first)
 ### General
 * `cds` shortcut, changes directory to `/export/subjects/scratch/` where data is autotransferred.
 * `scan_stab` starts the 32 channel stability (epyc or toro)
+* `fetchexam <EXAMNUM>` run on servers for non-multiband studies, fetches structural data from scanner at the end of the exam
+* `checkexam <EXAMNUM>` run on servers for non-multiband studies, gives summary of what has been transferred to server
 ### Inside scanner
 #### epyc
-* `fetchexam <EXAMNUM>` run on epyc for non-multiband studies, fetches structural data to epyc at the end of the exam
-* `um-flex` run on epyc at the end of the study after fetching the structural data over, starts the processing of older non-multiband studies.  
+
+* `um-flex` run on epyc at the end of the study after fetching the structural data over, starts the processing of older non-multiband studies (NOTE: soon to be obsolete).  
    
 
 The server to use for all outside scanning is **toro**.
 * `neton` before the scan starts, enables the needed network connection.  Will require the user password
 * `netoff` execute after the scan has ended. Disables the network connection enabled via neton.  Will require the user password
-* `fetchexam <EXAMNUM>` run on toro for all studies, fetches structural data to server at the end of the exam
 
 
 
