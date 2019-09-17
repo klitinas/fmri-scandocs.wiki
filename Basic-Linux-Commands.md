@@ -9,7 +9,6 @@ Note: for commands below you can use `man` to find out more info/other options, 
 * `cd <DIR>` change to a different directory
     * `cd /export/subjects` puts you into /export/subjects 
     * `cd ..` moves you up a directory (e.g, if you are in /export/subjects you'll move up to /export/)
-* `nautilus` opens a file manager window, similar to a Windows Explorer/Mac Finder interface 
 
 ## File Management
 * `cat <FILE>` output the contents of a text file (NOTE: works best on shorter files)
