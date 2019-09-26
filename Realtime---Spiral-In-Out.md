@@ -23,7 +23,7 @@
 
 9.  [SHELL] Once all is ready to collect the task runs (either feedback or no feedback), start the streaming.
     * `cd /export/subjects/realtime`
-    * `rds_launcher -o stream` [run after scan is prepped]
+    * `rds_launcher -o stream` [run before scan is prepped]
 
 10.  [MATLAB] Start the monitor to wait for incoming data
       * `in_out_rt_par_monitor`
