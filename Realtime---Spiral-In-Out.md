@@ -28,7 +28,13 @@
 9.  [MATLAB] Start the monitor to wait for incoming data
       * `in_out_rt_par_monitor`
 
-10.  Repeat steps 9 and 10 for all runs.
+10.  Repeat steps 9 and 10 for all runs.  
+
+    Notes for if a run is aborted:
+        * Stop the scan BEFORE stopping the streaming
+        * Delete or move stream.data somewhere aside from /export/subjects/realtime.
+
+ 
 
 11.  Make sure all pfiles, dicoms, and physio files are saved at the end of the scan.
  
