@@ -1,4 +1,4 @@
-1. Log into toro as realtime and change directories into `/export/subjects/realtime`. There is a shortcut on the linux computer in the control room.  Launch a terminal window and type `realtime`.
+1. Log into toro as realtime and change directories into `/export/subjects/realtime`. There is a shortcut on the linux computer in the control room.  Launch a terminal window and type `realtime`.  It will prompt for the password.
 
 2. Make sure that the 10 network is enabled. If not, enable with `neton`.  The tech should be able to take care of this step.
 
@@ -21,7 +21,7 @@
 
 7.  [SHELL] Once all is ready to collect the task runs (either feedback or no feedback), start the streaming. 
     * `cd /export/subjects/realtime`
-    * `rds_launcher -o stream` [run before scan is prepped (VERY IMPORTANT)]
+    * `stream` [run before scan is prepped (VERY IMPORTANT)]
 
 8.  [MATLAB] Start the monitor to wait for incoming data
       * `in_out_rt_par_monitor`
