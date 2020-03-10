@@ -28,9 +28,9 @@
 
 9.  Repeat steps 7 and 8 for all runs.  
 
-    Notes for if a run is aborted:
-        * Stop the scan BEFORE stopping the streaming
-        * Delete or move stream.data somewhere aside from /export/subjects/realtime.
+Notes for if a run is aborted:
+* Stop the scan BEFORE stopping the streaming
+* Delete or move stream.data somewhere aside from /export/subjects/realtime by executing the `abort` command on the command line.
 
  
 
