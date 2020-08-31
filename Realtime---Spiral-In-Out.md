@@ -17,6 +17,7 @@ For REMOTE control: On the windows machine designated for accessing remote machi
     * `/export/subjects/realtime/transform/invnacc_both_5.nii`
     * `/export/subjects/realtime/transform/resampled_subj_nacc5mask.nii`
 
+    NOTE: If running remotely, once the FSL window pops up on the scanner with the overlay, you can view it as well.  From the SHELL window, type `show_roi` to bring it up.
 
 6.  [MATLAB] set the environment
     * `load rtvars`  [check that iSlices is defined]
