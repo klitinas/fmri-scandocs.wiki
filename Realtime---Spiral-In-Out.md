@@ -1,3 +1,7 @@
+For REMOTE control: On the windows machine designated for accessing remote machines, start Nomachine and log into `argento.engin.umich.edu`. The following instructions are all to be done within that connection.
+
+***
+
 1. Log into toro as realtime and change directories into `/export/subjects/realtime`. There is a shortcut on the linux computer in the control room.  Launch a terminal window and type `realtime`.  It will prompt for the password.
 
 2. Make sure that the 10 network is enabled. If not, enable with `neton`.  The tech should be able to take care of this step.
