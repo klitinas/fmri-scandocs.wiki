@@ -6,7 +6,7 @@ For REMOTE control: On the windows machine designated for accessing remote machi
 
 2. Make sure that the 10 network is enabled. If not, enable with `neton`.  The tech should be able to take care of this step.
 
-3.  Open a second terminal window and log onto toro again via the `realtime` shortcut.  Start up matlab (type shortcut `mnn` to do so).
+3.  Open a second terminal window and log onto toro again via the `realtime` shortcut.  Start up matlab (type shortcut `mnn` to do so).  This should also automatically start a pool of workers for reconstruction.
 
 4.  [SCANNER] collect overlay and short pfile 
 
@@ -20,8 +20,7 @@ For REMOTE control: On the windows machine designated for accessing remote machi
     NOTE: If running remotely, once the FSL window pops up on the scanner with the overlay, you can view it as well.  From the SHELL window, type `show_roi` to bring it up.
 
 6.  [MATLAB] set the environment
-    * `load rtvars`  [check that iSlices is defined]
-    * `setrt_env` [check that roipltflg=1, refpltflg=0]
+    * `setrt_env` [check that roipltflg=1, refpltflg=0]. Also now does the `load rtvars` that used to be done separately.
     * `prep_tcpserver` [after prep_tcp is run on the paradigm machine]
 
 7.  [SHELL] Once all is ready to collect the task runs (either feedback or no feedback), start the streaming. 
