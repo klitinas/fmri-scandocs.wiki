@@ -79,6 +79,7 @@ This is a quick and in-progress training tutorial for fMRI Lab techs that focuse
 
 
 ###  Useful scripts cheat sheet
+See [diagram](https://docs.google.com/presentation/d/1KoFAE01wWQOp-9rUesQlOx9z08xGZnputjbQlD6hhlw/edit?usp=sharing) for simple schematic
 * SCANNER
     * `mbpush [EXAM]`: transfers raw k-space data to epyc/toro
     * `dcm2fiona [EXAM]`: outside scanner only, transfers ABCD data to fiona 
