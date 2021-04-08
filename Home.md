@@ -3,6 +3,8 @@
 * Linux command line   
     - [Basics](https://github.com/klitinas/fmri-scandocs/wiki/Basic-Linux-Commands)
     - [Lab-specific commands/shortcuts](https://github.com/klitinas/fmri-scandocs/wiki/Lab-specific-Linux-Cheatsheat)
+    - [Short tutorial](https://github.com/klitinas/fmri-scandocs/wiki/linux_tutorial)
+
     
 * Scanner/Server configuration
     - [Explorer (Inside magnet)](https://github.com/klitinas/fmri-scandocs/blob/master/inside_scanner_server_config_2019.png)
