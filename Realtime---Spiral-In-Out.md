@@ -49,8 +49,11 @@ Below are possible scenerios of things that may go wrong and steps to try to con
 1. Setup/ROI generation phase
 * pfile does not show up in `/export/subjects/realtime` on toro
 
-    On scanner, run `nacc_prep.sh`
-* pfile is there, but ROI files missing
+    On scanner, have tech run `nacc_prep.sh`
+* pfile is there, but overlay is missing
 
-    On toro, run `realtime_prep <PFILE>`
+    Have the tech run (on the scanner) `retry_nacc_overlay <EXAMNUM>`
 
+* ROI does not get generated
+
+    On toro as user=realtime, run `retry_makeroi.sh` command
