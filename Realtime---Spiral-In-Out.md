@@ -57,3 +57,6 @@ Below are possible scenerios of things that may go wrong and steps to try to con
 * ROI does not get generated
 
     On toro as user=realtime, run `retry_makeroi.sh` command
+
+2. Data streaming
+If there are issues with data streaming and there is time, have the tech reboot or do a TPS reset on the scanner.
