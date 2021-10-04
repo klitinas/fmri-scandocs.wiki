@@ -1,3 +1,5 @@
+ ## Procedure
+
 For REMOTE control: On the windows machine designated for accessing remote machines, start Nomachine and log into `argento.engin.umich.edu`. The following instructions are all to be done within that connection.
 
 ***
@@ -39,4 +41,16 @@ Notes for if a run is aborted:
  
 
 10.  Make sure all pfiles, dicoms, and physio files are saved at the end of the scan.
- 
+
+
+***
+ ## Troubleshooting
+Below are possible scenerios of things that may go wrong and steps to try to continue the scan.
+1. Setup/ROI generation phase
+* pfile does not show up in `/export/subjects/realtime` on toro
+
+    On scanner, run `nacc_prep.sh`
+* pfile is there, but ROI files missing
+
+    On toro, run `realtime_prep <PFILE>`
+
