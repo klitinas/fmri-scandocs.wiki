@@ -45,7 +45,7 @@ This is a quick and in-progress training tutorial for fMRI Lab techs that focuse
 
 14. Now, copy the sample file to your newly created directory with the `cp` command. Type `cp my_sample_file.txt my_subdir/`.  List the contents of my_subdir again and you should see the text file in the result.
 
-15. There is also a ‘subjects’ directory in commandline_practice.  Type `cds` to change directories into subjects/.  `cds` is a shortcut that we have on our servers (epyc, toro) that, longhand, is simply: `cd /export/subjects/scratch`.  That gets you where the subject data is transferred to from the scanner.  (for this tutorial, this is not actual subject data but just a basic mockup)
+15. There is also a ‘subjects’ directory in commandline_practice.  Type `cds` to change directories into subjects/.  `cds` is a shortcut that we have on our servers (epyc, goliath) that, longhand, is simply: `cd /export/subjects/scratch`.  That gets you where the subject data is transferred to from the scanner.  (for this tutorial, this is not actual subject data but just a basic mockup)
 
 
 16. List out the contents of the subjects directory (`ls -lrt`).  There are several subject folders.  Our convention is that the subject folder will be named with a combination of the patient ID typed into the scanner and the exam number.  The exam number is assigned by the scanner and is incremented by 1 with each new exam.  
@@ -64,7 +64,7 @@ This is a quick and in-progress training tutorial for fMRI Lab techs that focuse
 
     * `ls -d *_088*`:  Lists all subject directories containing the character string “*_088*”.  In this case, it lists all subject folders pertaining to exam numbers 8800-8899.  Filters like this can be useful when searching for specific data. 
 
-18. Change directories into bmh19stu10124_08949.  This has some actual subject data for this subject and is representative to what you would see on epyc/toro.  TIP: With these subject directories it helps to use the TAB completion trick.  Or, you can use similar filtering as with the `ls` command to ease up on typing.  If you type `cd bmh*8949`, and that’s the only directory that matches that pattern, it should get you to the right place.  (you can then use the pwd command to verify)
+18. Change directories into bmh19stu10124_08949.  This has some actual subject data for this subject and is representative to what you would see on epyc/goliath.  TIP: With these subject directories it helps to use the TAB completion trick.  Or, you can use similar filtering as with the `ls` command to ease up on typing.  If you type `cd bmh*8949`, and that’s the only directory that matches that pattern, it should get you to the right place.  (you can then use the pwd command to verify)
 
 
 19. Look in dicom/ (`ls dicom` for simple list, or `ls -lrt dicom` to list in order of timestamp).  Here, you will see all of the subdirectories containing DICOM files for each series that collected DICOM.  They are named according to series number, e.g. s00006 has files from series #6.   NOTE: most data is now collected as DICOM format.  
@@ -81,14 +81,13 @@ This is a quick and in-progress training tutorial for fMRI Lab techs that focuse
 ###  Useful scripts cheat sheet
 See [diagram](https://docs.google.com/presentation/d/1KoFAE01wWQOp-9rUesQlOx9z08xGZnputjbQlD6hhlw/edit?usp=sharing) for simple schematic
 * SCANNER
-    * `mbpush [EXAM]`: transfers raw k-space data to epyc/toro
     * `dcm2fiona [EXAM]`: outside scanner only, transfers ABCD data to fiona 
     * `cs`: shortcut to cleanscanner command, removes pfiles and physio files from scanner (note: make sure you have done all of the transfer before executing this)
 
-* SERVER (epyc/toro)
+* SERVER (epyc/goliath)
     * `fetchexam [EXAM]`: pulls dicoms and pfiles from scanner to server
     * `listraw`:  lists pfiles currently sitting on scanner
-    * `scan_stab`: starts stability data streaming 
+    * `getraw [PFILE]`: copies a given pfile from the scanner to whatever directory you are sitting in 
 
 
 
